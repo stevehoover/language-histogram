@@ -147,8 +147,8 @@ Programming languages stack upward and HDLs downward, on the same scale.</p>
 </div>
 <svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Mirrored histogram of language introductions by 5-year bin">${svg}</svg>
 <div id="tip"></div>
-<p class="notes">Counted once per language, not per revision (VHDL-2008 is VHDL), but distinct named successors count separately (C and C++; Verilog and SystemVerilog).
-Excluded: domain-specific languages (SQL, shells, awk, MATLAB, R), dialects (Turbo Pascal, Delphi), proof assistants, block-based languages (Scratch), analog-only and verification-only HDLs, IRs (FIRRTL, Calyx), and HLS tools that take plain C/C++.
+<p class="notes">Counted once per language, dated by its first version: revisions and successors released as the next version of the same language are folded in (VHDL-2008 into VHDL, SystemVerilog into Verilog, Amaranth into Migen, VB.NET into Visual Basic), but new languages built on another count separately (C and C++, Lisp and Scheme).
+Excluded: domain-specific languages (SQL, shells, awk, MATLAB, R), dialects (Turbo Pascal, Delphi, Maclisp), proof assistants, block-based languages (Scratch), analog-only and verification-only HDLs, IRs (FIRRTL, Calyx), and HLS tools that take plain C/C++.
 Programming-language years follow the English Wikipedia infobox ("First appeared"). HDL years come from papers, Wikipedia and repository or release history.
 Adoption ratings are judgment calls. Several early years are disputed (e.g. Lisp 1958 vs 1960, Rust 2010 vs 2012, PALASM 1978 vs early 1980s, AHDL is approximate); hover a block for notes, or see the table. Recent bins undercount: newer languages have had less time to gain adoption.
 Data: <a href="https://github.com/stevehoover/language-histogram/blob/main/languages.tsv">languages.tsv</a>, gathered 2026-11-29.</p>

@@ -5,12 +5,11 @@ PL	Speedcoding	Speedcoding	1953	low	Backus, IBM 701 interpretive system	https://
 PL	FLOW-MATIC	FLOW-MATIC	1955	low	Hopper; COBOL precursor; business-oriented; commercial release c. 1958	https://en.wikipedia.org/wiki/FLOW-MATIC
 PL	IT (Internal Translator)	IT	1956	low	Perlis, IBM 650; report dated 1957	https://en.wikipedia.org/wiki/Alan_Perlis
 PL	Fortran	Fortran	1957	high	First compiler delivered 1957 (design from 1954)	https://en.wikipedia.org/wiki/Fortran
-PL	ALGOL 58	ALGOL 58	1958	low	Originally IAL; influential via JOVIAL, MAD, NELIAC	https://en.wikipedia.org/wiki/ALGOL_58
+PL	ALGOL 58/60	ALGOL 58/60	1958	medium	ALGOL 58 (IAL) and its revision ALGOL 60; academic and European use, Burroughs systems	https://en.wikipedia.org/wiki/ALGOL_60
 PL	NELIAC	NELIAC	1958	low	Navy Electronics Lab ALGOL 58 derivative	https://en.wikipedia.org/wiki/NELIAC
 PL	MAD	MAD	1959	low	Michigan Algorithm Decoder; teaching and time-sharing	https://en.wikipedia.org/wiki/MAD_(programming_language)
-PL	Lisp	Lisp	1960	high	1960 CACM paper; 1958 (design start) also widely cited	https://en.wikipedia.org/wiki/Lisp_(programming_language)
+PL	Lisp	Lisp	1960	high	1960 CACM paper; 1958 (design start) also widely cited. Includes dialects such as Maclisp (1966) and Interlisp (1968)	https://en.wikipedia.org/wiki/Lisp_(programming_language)
 PL	COBOL	COBOL	1960	high	First compilers 1960; spec Dec 1959; business-oriented	https://en.wikipedia.org/wiki/COBOL
-PL	ALGOL 60	ALGOL 60	1960	medium	Academic and European use; Burroughs systems	https://en.wikipedia.org/wiki/ALGOL_60
 PL	JOVIAL	JOVIAL	1960	low	US military embedded and avionics	https://en.wikipedia.org/wiki/JOVIAL
 PL	SNOBOL	SNOBOL	1962	low	String processing; borderline general-purpose	https://en.wikipedia.org/wiki/SNOBOL
 PL	Simula	Simula	1962	low	Simula I 1962; Simula 67 (1967) is the widely cited version	https://en.wikipedia.org/wiki/Simula
@@ -21,26 +20,23 @@ PL	CORAL	CORAL	1964	low	UK defence real-time; CORAL 66 standardised c. 1966-70	h
 PL	APL	APL	1966	medium	Implementation 1966; notation from 1962	https://en.wikipedia.org/wiki/APL_(programming_language)
 PL	MUMPS	MUMPS	1966	medium	Integrated database; healthcare and finance; borderline general-purpose	https://en.wikipedia.org/wiki/MUMPS
 PL	ALGOL W	ALGOL W	1966	low	Wirth/Hoare; university teaching	https://en.wikipedia.org/wiki/ALGOL_W
-PL	Maclisp	Maclisp	1966	low	MIT Lisp dialect; AI research	https://en.wikipedia.org/wiki/Maclisp
 PL	Logo	Logo	1967	medium	Educational, but general-purpose	https://en.wikipedia.org/wiki/Logo_(programming_language)
 PL	BCPL	BCPL	1967	low	Systems and compilers; UK, Xerox Alto	https://en.wikipedia.org/wiki/BCPL
 PL	ALGOL 68	ALGOL 68	1968	low	Final Report 1968; implementations from 1970	https://en.wikipedia.org/wiki/ALGOL_68
 PL	FOCAL	FOCAL	1968	low	DEC PDP-8 interactive language	https://en.wikipedia.org/wiki/FOCAL_(programming_language)
-PL	Interlisp	Interlisp	1968	low	BBN/Xerox Lisp dialect	https://en.wikipedia.org/wiki/Interlisp
 PL	B	B	1969	low	Bell Labs, precursor to C	https://en.wikipedia.org/wiki/B_(programming_language)
 PL	Pascal	Pascal	1970	high	Teaching; industry via Turbo Pascal	https://en.wikipedia.org/wiki/Pascal_(programming_language)
 PL	Forth	Forth	1970	medium	Embedded, Open Firmware	https://en.wikipedia.org/wiki/Forth_(programming_language)
 PL	BLISS	BLISS	1970	low	DEC systems programming	https://en.wikipedia.org/wiki/BLISS
-PL	POP-2	POP-2	1970	low	Edinburgh AI research	https://en.wikipedia.org/wiki/POP-2
+PL	POP-2/POP-11	POP-2/11	1970	low	Edinburgh AI research; POP-11 (1975, Poplog) is its successor	https://en.wikipedia.org/wiki/POP-2
 PL	Smalltalk	Smalltalk	1972	medium	Smalltalk-80 (1980) was the widely known public release	https://en.wikipedia.org/wiki/Smalltalk
 PL	C	C	1972	high	Bell Labs	https://en.wikipedia.org/wiki/C_(programming_language)
 PL	Prolog	Prolog	1972	medium	Logic programming; AI and academia	https://en.wikipedia.org/wiki/Prolog
 PL	RTL/2	RTL/2	1972	low	ICI industrial real-time language	https://en.wikipedia.org/wiki/RTL/2
 PL	PL/M	PL/M	1973	medium	Intel; CP/M and firmware	https://en.wikipedia.org/wiki/PL/M
-PL	ML	ML	1973	low	LCF ML	https://en.wikipedia.org/wiki/ML_(programming_language)
+PL	ML (incl. Standard ML)	ML	1973	medium	LCF ML; Standard ML (1983) is its standardized successor, used in university teaching	https://en.wikipedia.org/wiki/ML_(programming_language)
 PL	Scheme	Scheme	1975	medium	Heavy teaching use (SICP)	https://en.wikipedia.org/wiki/Scheme_(programming_language)
 PL	CLU	CLU	1975	low	MIT; more influential than used	https://en.wikipedia.org/wiki/CLU_(programming_language)
-PL	POP-11	POP-11	1975	low	Poplog; AI teaching	https://en.wikipedia.org/wiki/POP-11
 PL	COMAL	COMAL	1975	low	BASIC/Pascal hybrid for schools	https://en.wikipedia.org/wiki/COMAL
 PL	Mesa	Mesa	1976	low	Xerox PARC in-house (Star)	https://en.wikipedia.org/wiki/Mesa_(programming_language)
 PL	Icon	Icon	1977	low	SNOBOL successor	https://en.wikipedia.org/wiki/Icon_(programming_language)
@@ -49,12 +45,11 @@ PL	Rexx	Rexx	1979	medium	IBM; shipped 1982; scripting but general-purpose	https:
 PL	Ada	Ada	1980	medium	MIL-STD-1815 Feb 1980; Ada 83 often cited	https://en.wikipedia.org/wiki/Ada_(programming_language)
 PL	CHILL	CHILL	1980	low	ITU telecom switching language	https://en.wikipedia.org/wiki/CHILL
 PL	Turing	Turing	1982	low	High-school teaching (Ontario)	https://en.wikipedia.org/wiki/Turing_(programming_language)
-PL	Standard ML	Standard ML	1983	medium	University teaching	https://en.wikipedia.org/wiki/Standard_ML
 PL	Occam	Occam	1983	low	INMOS Transputer	https://en.wikipedia.org/wiki/Occam_(programming_language)
 PL	Objective-C	Objective-C	1984	high	Cox/Love, work from c. 1982	https://en.wikipedia.org/wiki/Objective-C
 PL	Common Lisp	Common Lisp	1984	medium	CLtL1 1984; ANSI 1994	https://en.wikipedia.org/wiki/Common_Lisp
 PL	C++	C++	1985	high	Cfront release 1985; named C++ in 1983, C with Classes 1979	https://en.wikipedia.org/wiki/C%2B%2B
-PL	Caml	Caml	1985	low	OCaml predecessor; French education	https://en.wikipedia.org/wiki/Caml
+PL	Caml/OCaml	Caml/OCaml	1985	medium	Caml (1985), Caml Light, then Objective Caml (1996)	https://en.wikipedia.org/wiki/OCaml
 PL	Miranda	Miranda	1985	low	Lazy functional; Haskell precursor	https://en.wikipedia.org/wiki/Miranda_(programming_language)
 PL	Eiffel	Eiffel	1986	low	Some cite 1985 (design)	https://en.wikipedia.org/wiki/Eiffel_(programming_language)
 PL	Object Pascal	Object Pascal	1986	high	Apple/Wirth; Delphi (1995) is its dialect/product, not counted separately	https://en.wikipedia.org/wiki/Object_Pascal
@@ -67,7 +62,7 @@ PL	Modula-3	Modula-3	1988	low		https://en.wikipedia.org/wiki/Modula-3
 PL	Haskell	Haskell	1990	medium	Haskell 1.0 report	https://en.wikipedia.org/wiki/Haskell
 PL	J	J	1990	low	APL successor	https://en.wikipedia.org/wiki/J_(programming_language)
 PL	Python	Python	1991	high	0.9.1, Feb 1991	https://en.wikipedia.org/wiki/Python_(programming_language)
-PL	Visual Basic	Visual Basic	1991	high	Classic VB, May 1991	https://en.wikipedia.org/wiki/Visual_Basic_(classic)
+PL	Visual Basic (incl. VB.NET)	Visual Basic	1991	high	Classic VB, May 1991; VB.NET (2001) is its successor	https://en.wikipedia.org/wiki/Visual_Basic
 PL	Lua	Lua	1993	high	Mainly embedded	https://en.wikipedia.org/wiki/Lua
 PL	K	K	1993	low	Array language; kdb+/q in finance	https://en.wikipedia.org/wiki/K_(programming_language)
 PL	Ruby	Ruby	1995	high	Public 0.95, Dec 1995	https://en.wikipedia.org/wiki/Ruby_(programming_language)
@@ -75,10 +70,8 @@ PL	Java	Java	1995	high	May 1995	https://en.wikipedia.org/wiki/Java_(programming_
 PL	JavaScript	JavaScript	1995	high	Dec 1995	https://en.wikipedia.org/wiki/JavaScript
 PL	PHP	PHP	1995	high	Web-oriented, but general-purpose	https://en.wikipedia.org/wiki/PHP
 PL	Racket	Racket	1995	medium	As PLT Scheme; renamed 2010	https://en.wikipedia.org/wiki/Racket_(programming_language)
-PL	OCaml	OCaml	1996	medium		https://en.wikipedia.org/wiki/OCaml
 PL	ActionScript	ActionScript	1998	medium	Tied to Flash	https://en.wikipedia.org/wiki/ActionScript
 PL	C#	C#	2000	high	Announced Jul 2000; 1.0 in 2002	https://en.wikipedia.org/wiki/C_Sharp_(programming_language)
-PL	Visual Basic .NET	VB.NET	2001	medium	Beta 2001; shipped 2002	https://en.wikipedia.org/wiki/Visual_Basic_(.NET)
 PL	D	D	2001	low	D 1.0 in 2007	https://en.wikipedia.org/wiki/D_(programming_language)
 PL	Groovy	Groovy	2003	medium		https://en.wikipedia.org/wiki/Apache_Groovy
 PL	Squirrel	Squirrel	2003	low	Embedded game scripting	https://en.wikipedia.org/wiki/Squirrel_(programming_language)
@@ -118,7 +111,7 @@ HDL	KARL	KARL	1979	low	Kaiserslautern Register Language; European academia	https
 HDL	PALASM	PALASM	1981	medium	"Early 1980s" per Wikipedia (in use by 1983); some date it to the PAL launch, 1978	https://en.wikipedia.org/wiki/Programmable_Array_Logic
 HDL	CUPL	CUPL	1983	medium	Assisted Technology, Sep 1983	https://en.wikipedia.org/wiki/Programmable_Array_Logic
 HDL	ABEL	ABEL	1983	medium	Data I/O; 1984 per another Wikipedia article	https://en.wikipedia.org/wiki/Advanced_Boolean_Expression_Language
-HDL	Verilog	Verilog	1984	high	Gateway Design Automation; IEEE 1364 in 1995	https://en.wikipedia.org/wiki/Verilog
+HDL	Verilog (incl. SystemVerilog)	Verilog	1984	high	Gateway Design Automation; IEEE 1364 in 1995. Includes SystemVerilog (2002; IEEE 1800, 2005), whose additions are mostly for verification	https://en.wikipedia.org/wiki/Verilog
 HDL	VHDL	VHDL	1985	high	Version 7.2 released 1985; IEEE 1076 in 1987	https://en.wikipedia.org/wiki/Hardware_description_language
 HDL	ELLA	ELLA	1986	low	RSRE (UK)	https://en.wikipedia.org/wiki/ELLA_(programming_language)
 HDL	AHDL (Altera)	AHDL	1990	medium	Approximate: MAX+PLUS era; earliest dated manual found is 1995	https://en.wikipedia.org/wiki/Altera_Hardware_Description_Language
@@ -127,11 +120,10 @@ HDL	SpecC	SpecC	1997	low	UC Irvine papers from c. 1997; Wikipedia says 2001	http
 HDL	JHDL	JHDL	1998	low	BYU, FCCM 1998	https://doi.org/10.1109/fpga.1998.707895
 HDL	Lava	Lava	1998	low	Chalmers, ICFP 1998; includes Kansas Lava	https://doi.org/10.1145/289423.289440
 HDL	SystemC	SystemC	1999	high	OSCI announced Sep 1999; IEEE 1666 in 2005	https://en.wikipedia.org/wiki/SystemC
-HDL	SystemVerilog	SystemVerilog	2002	high	Accellera SV 3.0 (from Superlog); IEEE 1800 in 2005	https://en.wikipedia.org/wiki/SystemVerilog
 HDL	Bluespec	Bluespec	2003	medium	Bluespec Inc. 2003 (Sandburst-internal from c. 2000); open-sourced 2020	https://en.wikipedia.org/wiki/Bluespec
 HDL	MyHDL	MyHDL	2003	medium	PyPI 0.3, Sep 2003	https://pypi.org/project/myhdl/#history
 HDL	Clash	Clash	2010	medium	DSD 2010 paper (thesis 2009)	https://doi.org/10.1109/dsd.2010.21
-HDL	Migen	Migen	2011	medium	M-Labs; underlies LiteX	https://github.com/m-labs/migen
+HDL	Migen/Amaranth	Migen/Amaranth	2011	medium	M-Labs Migen (2011; underlies LiteX); its successor nMigen (2018) was renamed Amaranth in 2021	https://amaranth-lang.org/
 HDL	Chisel	Chisel	2012	medium	DAC 2012; Rocket Chip	https://doi.org/10.1145/2228360.2228584
 HDL	PyMTL	PyMTL	2014	medium	MICRO 2014; includes PyMTL3	https://doi.org/10.1109/micro.2014.50
 HDL	TL-Verilog	TL-Verilog	2014	low	Tools openly released 2014	http://www.tl-x.org/
@@ -142,7 +134,6 @@ HDL	Lucid	Lucid	2015	low	Alchitry/Embedded Micro hobbyist FPGA boards	https://we
 HDL	DFHDL (DFiant)	DFHDL	2017	low	FPL 2017; Scala 3 rewrite 2021	https://doi.org/10.23919/fpl.2017.8056858
 HDL	Magma	Magma	2017	low	Stanford AHA	https://github.com/phanrahan/magma
 HDL	PipelineC	PipelineC	2018	low	Repo May 2018	https://github.com/JulianKemmerer/PipelineC
-HDL	Amaranth (nMigen)	Amaranth	2018	medium	nMigen Dec 2018; renamed Amaranth 2021	https://github.com/m-labs/nmigen
 HDL	Silice	Silice	2019	low	Repo Oct 2019	https://github.com/sylefeb/Silice
 HDL	XLS (DSLX)	XLS	2020	low	Google, open-sourced May 2020	https://github.com/google/xls
 HDL	ROHD	ROHD	2021	low	Intel, v0.1.0 Nov 2021	https://github.com/intel/rohd/releases
